@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <title>Povijesni Blog</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Povijesni Blog</h1>
+    <a href="/new">Dodaj novi članak</a>
+    <ul>
+        {% for article in articles %}
+        <li><a href="/article/{{ article.id }}">{{ article.title }}</a></li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
